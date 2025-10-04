@@ -1,0 +1,87 @@
+/* Reset and font */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Body style */
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Box */
+div {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+  text-align: center;
+  width: 300px;
+  backdrop-filter: blur(8px);
+}
+
+/* Heading */
+h1 {
+  color: #fff;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+}
+
+/* Input */
+input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 10px;
+  background: #4e9af1;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #367ed9;
+}
+
+/* Error / Success Message */
+#err {
+  margin-top: 10px;
+  font-weight: 600;
+  min-height: 25px;
+  color: #ff4d4d;
+}
+
+.success {
+  color: #4cff4c !important;
+}
+
+
+#err {
+  color: red;
+  font-weight: 500;
+  margin-top: 10px;
+}
+
+#err.success {
+  color: green;
+  font-weight: 600;
+}
